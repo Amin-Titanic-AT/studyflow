@@ -19,6 +19,20 @@ A modern, cloud-connected platform for managing tasks, study schedules, personal
 
 ## Overview
 
+## Screenshots
+
+### Dashboard
+![StudyFlow Dashboard](screenshots/dashboard.png)
+
+### Task Management
+![StudyFlow Tasks](screenshots/tasks.png)
+
+### Study Planner
+![StudyFlow Planner](screenshots/planner.png)
+
+### Analytics
+![StudyFlow Analytics](screenshots/analytics.png)
+
 StudyFlow is a responsive study management and productivity application designed to help users organize their daily activities, manage personal tasks, write notes, and track their progress.
 
 The application combines a modern interface with cloud-based data storage to provide a consistent personal workspace.
