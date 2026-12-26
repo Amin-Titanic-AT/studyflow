@@ -1,128 +1,221 @@
  <div align="center">
 
-# StudyFlow
+# ✦ StudyFlow
 
 ### Premium Study & Productivity Workspace
 
-A modern, cloud-connected platform for managing tasks, study schedules, personal notes, and focused work sessions.
+**Plan Better. Focus Deeper. Achieve More.**
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-42D9D0?style=for-the-badge)](https://amin-titanic-at.github.io/studyflow/)
+A modern, cloud-connected productivity platform designed to help users manage tasks, organize study schedules, write notes, and track personal progress.
+
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Open_App-42ded0?style=for-the-badge)](https://amin-titanic-at.github.io/studyflow/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Amin-Titanic-AT/studyflow)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Cloudflare](https://img.shields.io/badge/Cloudflare-Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-
-**Plan Better. Focus Deeper. Achieve More.**
 
 </div>
 
 ---
 
-## Overview
+## 📌 Overview
 
-## Screenshots
+StudyFlow is a modern study management and productivity application built to provide users with a personal workspace for organizing their daily activities.
+
+It combines a responsive interface, cloud-based storage, task management, productivity analytics, and a focus timer in one application.
+
+StudyFlow is designed with a Persian right-to-left interface and supports the Persian Jalali calendar for date entry and display.
+
+**Live Application:**
+
+https://amin-titanic-at.github.io/studyflow/
+
+---
+
+## ✨ Features
+
+### 1. Smart Dashboard
+
+- Personalized dashboard.
+- Overview of all registered tasks.
+- Completed and pending task statistics.
+- Overall progress indicator.
+- Weekly activity chart.
+- Quick navigation to application sections.
+
+### 2. Task Management
+
+- Create new tasks.
+- Edit existing tasks.
+- Delete tasks.
+- Mark tasks as completed.
+- Organize tasks into categories.
+- Search tasks by title and category.
+- Filter by completion status and date.
+- Identify overdue activities.
+- Persian Jalali date input.
+
+### 3. Persian Calendar
+
+- Jalali date input.
+- Automatic Jalali-to-Gregorian conversion.
+- Persian date display throughout the application.
+- Gregorian ISO date storage in the backend.
+- Date validation.
+
+### 4. Study Planner
+
+- Organize tasks by date.
+- View today's activities.
+- Track upcoming tasks.
+- Identify overdue tasks.
+- Display a chronological activity timeline.
+
+### 5. Personal Notes
+
+- Create personal notes.
+- Edit saved notes.
+- Delete notes.
+- Search note titles and content.
+- Store notes in Cloudflare D1.
+
+### 6. Focus Timer
+
+- 25-minute focus sessions.
+- 5-minute break sessions.
+- Circular progress indicator.
+- Pause and resume functionality.
+- Reset timer.
+- Record completed focus sessions in the backend.
+
+### 7. Productivity Analytics
+
+- Total task statistics.
+- Completed and pending task statistics.
+- Task completion percentage.
+- Weekly activity visualization.
+- Category distribution.
+- Focus session statistics.
+- Total focus time.
+
+### 8. User Experience
+
+- Modern dark interface.
+- Light theme.
+- Responsive desktop and mobile layouts.
+- Glass-inspired visual elements.
+- Smooth transitions.
+- Persian right-to-left layout.
+- Toast notifications.
+- Loading and connection indicators.
+
+### 9. Data Management
+
+- Cloud-based data storage.
+- JSON data export.
+- Individual user data separation.
+- Authenticated API requests.
+
+---
+
+## 🖼 Screenshots
 
 ### Dashboard
+
 ![StudyFlow Dashboard](screenshots/dashboard.png)
 
 ### Task Management
+
 ![StudyFlow Tasks](screenshots/tasks.png)
 
 ### Study Planner
+
 ![StudyFlow Planner](screenshots/planner.png)
 
+### Personal Notes
+
+![StudyFlow Notes](screenshots/notes.png)
+
 ### Analytics
+
 ![StudyFlow Analytics](screenshots/analytics.png)
 
-StudyFlow is a responsive study management and productivity application designed to help users organize their daily activities, manage personal tasks, write notes, and track their progress.
+---
 
-The application combines a modern interface with cloud-based data storage to provide a consistent personal workspace.
-
-## Features
-
-### Dashboard
-- Personalized productivity dashboard.
-- Overview of total, completed, and pending tasks.
-- Overall progress indicator.
-- Weekly activity visualization.
-- Quick access to important sections.
-
-### Task Management
-- Create, edit, and delete tasks.
-- Mark tasks as completed.
-- Organize activities by category.
-- Search and filter tasks.
-- Track overdue and upcoming activities.
-- Persian Jalali date input and display.
-
-### Study Planner
-- Organize activities by date.
-- View daily and upcoming tasks.
-- Identify completed and overdue activities.
-
-### Personal Notes
-- Create and manage personal notes.
-- Edit and delete saved notes.
-- Search through note titles and content.
-
-### Focus Timer
-- 25-minute focus sessions.
-- 5-minute break sessions.
-- Session completion tracking.
-- Cloud-based focus statistics.
-
-### Analytics
-- Task completion statistics.
-- Weekly productivity chart.
-- Category distribution.
-- Focus session and time summaries.
-
-### Personalization
-- Dark and light themes.
-- Responsive desktop and mobile layouts.
-- Persian right-to-left interface.
-- JSON data export.
-
-## Technology Stack
+## 🛠 Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Application structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Application logic |
+| CSS3 | User interface and responsive design |
+| JavaScript ES6+ | Application logic |
+| Web Crypto API | Password and session token hashing |
 | Cloudflare Workers | Backend API |
-| Cloudflare D1 | Database |
+| Cloudflare D1 | Relational database |
+| GitHub | Source code management |
 | GitHub Pages | Frontend hosting |
-| Web Crypto API | Password hashing and session token hashing |
 
-## Architecture
+---
+
+## 🏗 Architecture
+
+StudyFlow uses a frontend/backend architecture.
 
 ```text
-                 StudyFlow
+                 STUDYFLOW
                      |
           +----------+----------+
           |                     |
-     Frontend               Backend
+       FRONTEND              BACKEND
           |                     |
-     GitHub Pages         Cloudflare Worker
+      GitHub Pages        Cloudflare Worker
+          |                     |
+          |                REST API
           |                     |
           +----------+----------+
                      |
                 Cloudflare D1
                      |
-       +-------------+-------------+
-       |             |             |
-      Users         Tasks         Notes
+          +----------+----------+
+          |          |          |
+        Users      Tasks       Notes
                      |
-               Focus Sessions
+                Focus Sessions
 ```
 
-## Live Demo
+### Frontend
 
-Explore the application:
+The frontend is a responsive single-page application built using HTML, CSS, and JavaScript.
 
-**https://amin-titanic-at.github.io/studyflow/**
+### Backend
 
-## Backend API
+The backend is powered by Cloudflare Workers and provides authentication, task management, notes, focus sessions, and analytics endpoints.
+
+### Database
+
+Cloudflare D1 is used to store user accounts, sessions, tasks, notes, and focus session records.
+
+---
+
+## 🗄 Database Structure
+
+StudyFlow uses the following D1 tables:
+
+| Table | Description |
+|---|---|
+| `users` | User accounts and password hashes |
+| `sessions` | Authenticated user sessions |
+| `tasks` | User-specific tasks |
+| `notes` | Personal user notes |
+| `focus_sessions` | Completed focus sessions |
+
+User-owned records are associated with their corresponding user IDs.
+
+---
+
+## 🌐 API Documentation
+
+### Production API
 
 Base URL:
 
@@ -130,16 +223,52 @@ Base URL:
 https://studyflow-api.amirhossein908925.workers.dev
 ```
 
+### Health Check
+
+| Method | Endpoint |
+|---|---|
+| GET | `/api/health` |
+
+Example response:
+
+```json
+{
+  "ok": true,
+  "database": "connected",
+  "app": "StudyFlow API",
+  "version": "1.0.0"
+}
+```
+
 ### Authentication
 
 | Method | Endpoint | Description |
 |---|---|---|
-| POST | `/api/auth/register` | Create an account |
+| POST | `/api/auth/register` | Register a new account |
 | POST | `/api/auth/login` | Authenticate a user |
 | POST | `/api/auth/logout` | End the current session |
-| GET | `/api/me` | Get current user information |
+| GET | `/api/me` | Retrieve current user information |
 
-### Tasks
+Registration example:
+
+```json
+{
+  "username": "amin_2026",
+  "displayName": "Amin",
+  "password": "YOUR_PASSWORD"
+}
+```
+
+Login example:
+
+```json
+{
+  "username": "amin_2026",
+  "password": "YOUR_PASSWORD"
+}
+```
+
+### Task Management
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -147,6 +276,16 @@ https://studyflow-api.amirhossein908925.workers.dev
 | POST | `/api/tasks` | Create a task |
 | PATCH | `/api/tasks/:id` | Update a task |
 | DELETE | `/api/tasks/:id` | Delete a task |
+
+Create task example:
+
+```json
+{
+  "title": "Study Mathematics",
+  "category": "مطالعه",
+  "dueDate": "2026-12-26"
+}
+```
 
 ### Notes
 
@@ -157,96 +296,211 @@ https://studyflow-api.amirhossein908925.workers.dev
 | PATCH | `/api/notes/:id` | Update a note |
 | DELETE | `/api/notes/:id` | Delete a note |
 
-### Focus & Analytics
+### Focus Sessions
 
 | Method | Endpoint | Description |
 |---|---|---|
 | GET | `/api/focus-sessions` | Retrieve focus sessions |
-| POST | `/api/focus-sessions` | Record a completed session |
+| POST | `/api/focus-sessions` | Record a completed focus session |
+
+Example:
+
+```json
+{
+  "durationMinutes": 25
+}
+```
+
+### Statistics
+
+| Method | Endpoint | Description |
+|---|---|---|
 | GET | `/api/stats` | Retrieve productivity statistics |
-| GET | `/api/health` | Check API and database connectivity |
 
-Authenticated endpoints require a Bearer token.
+Authenticated endpoints require a Bearer token:
 
-## Database Structure
+```http
+Authorization: Bearer YOUR_SESSION_TOKEN
+```
 
-StudyFlow uses Cloudflare D1 with the following tables:
+All API requests use JSON where a request body is required.
 
-- `users`
-- `sessions`
-- `tasks`
-- `notes`
-- `focus_sessions`
+---
 
-User-owned records are associated with their respective user IDs.
+## 🚀 Installation & Deployment
 
-## Deployment
+### 1. Clone the Repository
 
-### Frontend
+```bash
+git clone https://github.com/Amin-Titanic-AT/studyflow.git
+```
 
-The frontend is hosted using GitHub Pages.
+### 2. Open the Project
 
-1. Fork or clone the repository.
-2. Keep the main HTML file named `index.html`.
-3. Open repository settings.
-4. Navigate to Pages.
-5. Select deployment from the `main` branch and `/root`.
-6. Save the configuration.
+```bash
+cd studyflow
+```
 
-### Backend
+### 3. Run Locally
 
-The backend runs on Cloudflare Workers.
+Because the frontend is a static application, it can be served using a local HTTP server.
 
-1. Create a Cloudflare Worker.
-2. Connect a D1 database using the binding name `DB`.
-3. Configure the Worker code.
-4. Deploy the Worker.
-5. Set the frontend API base URL to your Worker address.
+For example, with Python:
 
-## Project Structure
+```bash
+python -m http.server 5500
+```
+
+Then open:
+
+```text
+http://localhost:5500
+```
+
+The production API currently allows the configured GitHub Pages origin and the listed localhost development origins.
+
+### 4. Deploy with GitHub Pages
+
+1. Open your GitHub repository.
+2. Navigate to Settings.
+3. Open Pages.
+4. Select Deploy from a branch.
+5. Select the `main` branch.
+6. Select `/root`.
+7. Save your settings.
+
+Live URL:
+
+https://amin-titanic-at.github.io/studyflow/
+
+### 5. Backend Deployment
+
+The backend is deployed using Cloudflare Workers.
+
+Required configuration:
+
+| Configuration | Value |
+|---|---|
+| Worker Name | `studyflow-api` |
+| D1 Database | `studyflow-db` |
+| D1 Binding | `DB` |
+
+Make sure the Worker has the correct D1 binding configured before deployment.
+
+---
+
+## 🔐 Security
+
+StudyFlow includes several security-related mechanisms:
+
+- Password hashing using PBKDF2 and SHA-256.
+- Randomly generated session tokens.
+- SHA-256 hashing of stored session tokens.
+- Authenticated API endpoints.
+- User-specific database queries.
+- Prepared SQL statements.
+- Request validation.
+- CORS origin restrictions.
+- `Cache-Control: no-store` on API responses.
+
+**Production considerations:**
+
+- Add API rate limiting.
+- Implement account recovery.
+- Strengthen browser-side security policies.
+- Review session expiration and revocation.
+- Perform additional security testing before accepting public users.
+
+Never publish passwords, session tokens, Cloudflare API tokens, or other private credentials.
+
+---
+
+## 📱 Responsive Design
+
+StudyFlow is designed to work on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile devices.
+
+The interface adapts to different screen sizes while maintaining its Persian RTL layout.
+
+---
+
+## 🗺 Roadmap
+
+| Feature | Status |
+|---|---|
+| Authentication | Implemented |
+| Dashboard | Implemented |
+| Task Management | Implemented |
+| Jalali Calendar | Implemented |
+| Study Planner | Implemented |
+| Personal Notes | Implemented |
+| Focus Timer | Implemented |
+| Productivity Analytics | Implemented |
+| Dark and Light Themes | Implemented |
+| JSON Export | Implemented |
+| Advanced Notifications | Planned |
+| Recurring Tasks | Planned |
+| Progressive Web App | Planned |
+| Telegram Mini App | Planned |
+| Advanced Calendar | Planned |
+
+---
+
+## 📂 Project Structure
 
 ```text
 studyflow/
 │
 ├── index.html
 ├── README.md
-└── LICENSE
+├── LICENSE
+│
+└── screenshots/
+    ├── dashboard.png
+    ├── tasks.png
+    ├── planner.png
+    ├── notes.png
+    └── analytics.png
 ```
 
-## Security Notes
+---
 
-- Passwords are stored as derived hashes rather than plaintext.
-- Session tokens are stored as hashes in the database.
-- API requests use prepared SQL statements.
-- User-specific data is scoped by authenticated user IDs.
-- The frontend stores the active session token in session storage.
+## 👨‍💻 Author
 
-Additional production security measures, including rate limiting, account recovery, and stronger browser-side security policies, should be implemented before public production use.
+<div align="center">
 
-## Future Roadmap
+### Amin
 
-- [ ] Advanced calendar interface
-- [ ] Recurring tasks
-- [ ] Task priorities and reminders
-- [ ] Improved analytics
-- [ ] Account recovery
-- [ ] Extended notification system
-- [ ] Telegram Mini App integration
-- [ ] Progressive Web App support
-- [ ] Advanced personalization
+Software Developer & Creative Builder
 
-## Author
+[![GitHub](https://img.shields.io/badge/GitHub-Amin--Titanic--AT-181717?style=for-the-badge&logo=github)](https://github.com/Amin-Titanic-AT)
 
-**Amin — Amin-Titanic-AT**
+[GitHub Profile](https://github.com/Amin-Titanic-AT)
 
-GitHub: https://github.com/Amin-Titanic-AT
+</div>
+
+---
+
+## 📄 License
+
+This project is distributed under the MIT License.
+
+See the [LICENSE](LICENSE) file for more information.
 
 ---
 
 <div align="center">
 
-**Built with curiosity, creativity, and a passion for software development.**
+### BUILD • LEARN • CREATE
 
-Keep Learning. Keep Building. Keep Improving.
+**StudyFlow — Your Productivity, Your Progress.**
+
+Built with curiosity, creativity, and a passion for software development.
+
+⭐ If you find this project interesting, consider giving it a star!
 
 </div>
